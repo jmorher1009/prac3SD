@@ -1,0 +1,6 @@
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\bin\Debug\ServicioBiblioteca.dll
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\bin\Debug\ServicioBiblioteca.pdb
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\obj\Debug\ServicioBiblioteca.csproj.AssemblyReference.cache
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\obj\Debug\ServicioBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\obj\Debug\ServicioBiblioteca.dll
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\ServicioBiblioteca\obj\Debug\ServicioBiblioteca.pdb

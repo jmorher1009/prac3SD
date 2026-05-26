@@ -1,0 +1,11 @@
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\bin\Debug\Cliente.exe.config
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\bin\Debug\Cliente.exe
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\bin\Debug\Cliente.pdb
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\bin\Debug\ServicioBiblioteca.dll
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\bin\Debug\ServicioBiblioteca.pdb
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.csproj.AssemblyReference.cache
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.csproj.CoreCompileInputs.cache
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.csproj.Up2Date
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.exe
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.pdb
+C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Cliente\obj\Debug\Cliente.exe.config
