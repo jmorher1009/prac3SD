@@ -9,3 +9,14 @@ C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\S
 C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Servidor\obj\Debug\Servidor.exe
 C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Servidor\obj\Debug\Servidor.pdb
 C:\Users\Echo\Desktop\Apio\Sistemas_Distribuidos\Practica_3\ServicioBiblioteca\Servidor\obj\Debug\Servidor.exe.config
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\bin\Debug\Servidor.exe.config
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\bin\Debug\Servidor.exe
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\bin\Debug\Servidor.pdb
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\bin\Debug\ServicioBiblioteca.dll
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\bin\Debug\ServicioBiblioteca.pdb
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.csproj.AssemblyReference.cache
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.exe.config
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.csproj.CoreCompileInputs.cache
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.csproj.Up2Date
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.exe
+C:\Users\Echo\Desktop\uni\Sd\NetRem\ServicioBiblioteca\Servidor\obj\Debug\Servidor.pdb

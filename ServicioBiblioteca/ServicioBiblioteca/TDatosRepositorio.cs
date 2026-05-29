@@ -30,24 +30,6 @@ namespace ServicioBiblioteca
             RutaRepositorio = rutaRepositorio;
         }
 
-        public override int GetHashCode()
-        {
-            if (NombreRepositorio != null)
-            {
-                return NombreRepositorio.GetHashCode();
-            }
-            return 0;
-        }
-
-        public override bool Equals(object obj)
-        {
-            TDatosRepositorio other = obj as TDatosRepositorio;
-            if (other == null)
-            {
-                return false;
-            }
-
-            return NumeroLibros == other.NumeroLibros && NombreRepositorio == other.NombreRepositorio && DireccionRepositorio == other.DireccionRepositorio;
-        }
+    
     }
 }

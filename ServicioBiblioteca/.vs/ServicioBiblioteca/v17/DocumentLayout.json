@@ -1,45 +1,45 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\",
+  "WorkspaceRootPath": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\gestorbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\gestorbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E5757FF-5935-40DF-ACF6-227FC3B904DC}|Cliente\\Cliente.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\cliente\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5757FF-5935-40DF-ACF6-227FC3B904DC}|Cliente\\Cliente.csproj|solutionrelative:cliente\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\gestorbiblioteca_intf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\gestorbiblioteca_intf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\repositoriolibrointf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\repositoriolibrointf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\listrepositoriolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\listrepositoriolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\servidor\\servidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\servidor\\servidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|solutionrelative:servidor\\servidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\tlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\tlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\tlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\tdatosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\tdatosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\tdatosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\comparadorlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\repositoriolibrointf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\repositoriolibrointf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\listrepositoriolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\listrepositoriolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\gestorbiblioteca_intf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\gestorbiblioteca_intf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\uni\\sd\\netrem\\serviciobiblioteca\\serviciobiblioteca\\gestorbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\gestorbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\serviciobiblioteca\\comparadorlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|solutionrelative:serviciobiblioteca\\comparadorlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\servidor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{9E5757FF-5935-40DF-ACF6-227FC3B904DC}|Cliente\\Cliente.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\cliente\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5757FF-5935-40DF-ACF6-227FC3B904DC}|Cliente\\Cliente.csproj|solutionrelative:cliente\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\servidor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|solutionrelative:servidor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
@@ -47,12 +47,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Servidor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{654BCFDC-FE10-402D-96D4-0E4B53CC7DA9}|Servidor\\Servidor.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\servidor\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FA0C418-35A8-4954-BA44-EC7A5D499086}|ServicioBiblioteca\\ServicioBiblioteca.csproj|c:\\users\\echo\\desktop\\apio\\sistemas_distribuidos\\practica_3\\serviciobiblioteca\\serviciobiblioteca\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,91 +56,88 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "App.config",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\App.config",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\App.config",
               "RelativeDocumentMoniker": "Servidor\\App.config",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\App.config",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\App.config",
               "RelativeToolTip": "Servidor\\App.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-05-26T09:16:42.84Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T09:16:42.84Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "ServicioBiblioteca",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ServicioBiblioteca.csproj",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ServicioBiblioteca.csproj",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\ServicioBiblioteca.csproj",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ServicioBiblioteca.csproj",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ServicioBiblioteca.csproj",
               "RelativeToolTip": "ServicioBiblioteca\\ServicioBiblioteca.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-05-26T09:16:37.009Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T09:16:37.009Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "Servidor",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\Servidor.csproj",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\Servidor.csproj",
               "RelativeDocumentMoniker": "Servidor\\Servidor.csproj",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\Servidor.csproj",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\Servidor.csproj",
               "RelativeToolTip": "Servidor\\Servidor.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-05-26T08:33:59.022Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-26T08:33:59.022Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "Cliente.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Cliente\\Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Cliente\\Cliente.cs",
               "RelativeDocumentMoniker": "Cliente\\Cliente.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Cliente\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Cliente\\Cliente.cs",
               "RelativeToolTip": "Cliente\\Cliente.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAWwFoAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:56.642Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "ComparadorLibro.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ComparadorLibro.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ComparadorLibro.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\ComparadorLibro.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ComparadorLibro.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ComparadorLibro.cs",
               "RelativeToolTip": "ServicioBiblioteca\\ComparadorLibro.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:55.455Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "GestorBiblioteca.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\GestorBiblioteca.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca.cs",
               "RelativeToolTip": "ServicioBiblioteca\\GestorBiblioteca.cs",
-              "ViewState": "AgIAAC4BAAAAAAAAAAAjwCwBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEABAAAAAAAAAAAMwBoBAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:54.915Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "GestorBiblioteca_Intf.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
               "RelativeToolTip": "ServicioBiblioteca\\GestorBiblioteca_Intf.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -157,11 +148,11 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "ListRepositorioLibro.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ListRepositorioLibro.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ListRepositorioLibro.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\ListRepositorioLibro.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\ListRepositorioLibro.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\ListRepositorioLibro.cs",
               "RelativeToolTip": "ServicioBiblioteca\\ListRepositorioLibro.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:53.848Z",
               "EditorCaption": ""
@@ -170,9 +161,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "RepositorioLibroIntf.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\RepositorioLibroIntf.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\RepositorioLibroIntf.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\RepositorioLibroIntf.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\RepositorioLibroIntf.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\RepositorioLibroIntf.cs",
               "RelativeToolTip": "ServicioBiblioteca\\RepositorioLibroIntf.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -181,37 +172,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "TDatosRepositorio.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\TDatosRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\TDatosRepositorio.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\TDatosRepositorio.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\TDatosRepositorio.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\TDatosRepositorio.cs",
               "RelativeToolTip": "ServicioBiblioteca\\TDatosRepositorio.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAAwDQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:52.446Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "TLibro.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\TLibro.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\TLibro.cs",
               "RelativeDocumentMoniker": "ServicioBiblioteca\\TLibro.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\ServicioBiblioteca\\TLibro.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\ServicioBiblioteca\\TLibro.cs",
               "RelativeToolTip": "ServicioBiblioteca\\TLibro.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAuwCkAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T08:33:51.327Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "Servidor.cs",
-              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\Servidor.cs",
+              "DocumentMoniker": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\Servidor.cs",
               "RelativeDocumentMoniker": "Servidor\\Servidor.cs",
-              "ToolTip": "C:\\Users\\Echo\\Desktop\\Apio\\Sistemas_Distribuidos\\Practica_3\\ServicioBiblioteca\\Servidor\\Servidor.cs",
+              "ToolTip": "C:\\Users\\Echo\\Desktop\\uni\\Sd\\NetRem\\ServicioBiblioteca\\Servidor\\Servidor.cs",
               "RelativeToolTip": "Servidor\\Servidor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

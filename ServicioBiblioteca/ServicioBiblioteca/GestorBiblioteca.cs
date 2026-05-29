@@ -49,6 +49,7 @@ namespace ServicioBiblioteca
 
                             datosRepositorio.RepositorioLibro.AniadirLibro(libro);
                             librosTodosRepositorios.Add(libro);
+                           
                         }
 
                         repositoriosCargados.Add(datosRepositorio);
